@@ -1,0 +1,721 @@
+/* =========================
+   LARGE TABLETS / LAPTOPS
+========================= */
+
+@media (max-width: 1200px) {
+
+  #my-nav {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+
+  .my-header {
+    padding-top: 100px;
+  }
+
+  .my-header .left-header,
+  .my-header .right-header {
+    width: 48%;
+  }
+
+  .h1-header {
+    font-size: 50px;
+  }
+
+  .img-header {
+    height: 350px;
+  }
+
+  .activ-players {
+    left: -30px;
+  }
+
+  .header-section h2 {
+    font-size: 50px;
+  }
+
+  .img-slider {
+    height: 280px;
+  }
+
+  .team-info {
+    padding: 25px 45px 25px 20px !important;
+  }
+
+  .team-name {
+    font-size: 20px;
+  }
+
+  .info-card {
+    padding: 30px;
+  }
+
+  .contact-form {
+    padding: 30px;
+  }
+}
+
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 991px) {
+
+  /* ---------- NAVBAR ---------- */
+
+  #my-nav {
+    padding: 0.8rem 1.5rem !important;
+  }
+
+  #my-nav .container-fluid {
+    padding: 0 !important;
+  }
+
+  #my-nav .navbar-collapse {
+    background-color: var(--bg-main);
+    padding: 20px;
+    margin-top: 15px;
+    border: 1px solid #252b36;
+    border-radius: 10px;
+  }
+
+  #my-nav .navbar-nav {
+    margin-bottom: 20px !important;
+  }
+
+  #my-nav .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  #my-nav .d-flex {
+    flex-wrap: wrap;
+  }
+
+  #my-nav .navbar-toggler {
+    border-color: var(--main-color);
+  }
+
+  #my-nav .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(203, 254, 28, 0.25);
+  }
+
+  /* ---------- HERO ---------- */
+
+  .my-header {
+    min-height: auto !important;
+    padding: 130px 0 80px;
+  }
+
+  .my-header > .container {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .my-header .left-header,
+  .my-header .right-header {
+    width: 100%;
+  }
+
+  .left-header {
+    text-align: center;
+  }
+
+  .h1-header {
+    font-size: 52px;
+    line-height: 1.1;
+  }
+
+  .pr-header {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buttons-header {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .buttons-header button {
+    margin: 0 !important;
+  }
+
+  .right-header {
+    display: flex;
+    justify-content: center;
+  }
+
+  .img-header {
+    max-width: 650px;
+    height: 400px;
+  }
+
+  .activ-players {
+    left: -20px;
+  }
+
+  /* ---------- OUR GAMES ---------- */
+
+  .header-section h2 {
+    font-size: 45px;
+  }
+
+  #carouselExample .carousel-item > .d-flex {
+    flex-wrap: wrap;
+  }
+
+  .img-slider {
+    flex: 0 0 calc(50% - 10px);
+    height: 280px;
+  }
+
+  .img-slider:last-child {
+    display: none;
+  }
+
+  /* ---------- WHAT WE DO ---------- */
+
+  .wwd {
+    padding: 90px 0;
+  }
+
+  .card-wwd,
+  .wwd-img {
+    height: 280px;
+  }
+
+  /* ---------- TEAM ---------- */
+
+  .team-section {
+    padding: 80px 0;
+  }
+
+  .team-card {
+    height: 360px;
+  }
+
+  .team-info {
+    padding: 30px 50px 30px 25px !important;
+  }
+
+  /* ---------- CONTACT ---------- */
+
+  .contact-section {
+    padding: 80px 0;
+  }
+
+  .info-card {
+    min-height: 160px;
+  }
+
+  /* ---------- FOOTER ---------- */
+
+  .site-footer {
+    padding: 60px 0 30px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 767px) {
+
+  /* ---------- NAVBAR ---------- */
+
+  #my-nav {
+    padding: 0.7rem 1rem !important;
+  }
+
+  #my-nav .navbar-brand span {
+    font-size: 1rem !important;
+  }
+
+  #my-nav .icon-logo {
+    font-size: 1rem;
+  }
+
+  #my-nav .navbar-collapse {
+    padding: 15px;
+  }
+
+  #my-nav .d-flex {
+    gap: 15px !important;
+  }
+
+  #my-nav .my-icon {
+    margin-right: 0 !important;
+  }
+
+  .sign {
+    width: 90px;
+    font-size: 14px !important;
+  }
+
+  /* ---------- HERO ---------- */
+
+  .my-header {
+    padding: 110px 20px 70px;
+  }
+
+  .my-header > .container {
+    gap: 45px;
+  }
+
+  .h1-header {
+    font-size: 38px;
+    line-height: 1.1;
+  }
+
+  .pr-header {
+    font-size: 14px;
+    line-height: 1.8 !important;
+  }
+
+  .buttons-header {
+    margin-top: 30px !important;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .buttons-header button {
+    width: 100%;
+    max-width: 300px;
+    height: 55px;
+  }
+
+  .img-header {
+    height: 250px;
+    max-width: 100%;
+  }
+
+  .activ-players {
+    width: 150px;
+    height: 80px;
+    left: 10px;
+    bottom: -15px !important;
+  }
+
+  .activ-players p:first-child {
+    font-size: 12px !important;
+  }
+
+  .activ-players p:last-child {
+    font-size: 16px !important;
+  }
+
+  .icon-cup {
+    font-size: 16px !important;
+  }
+
+  /* ---------- SECTION HEADERS ---------- */
+
+  .header-section {
+    padding: 0 15px;
+  }
+
+  .header-section h2 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .span-header-section::before,
+  .span-header-section::after {
+    display: none;
+  }
+
+  /* ---------- OUR GAMES ---------- */
+
+  .our {
+    padding-bottom: 80px;
+  }
+
+  #carouselExample .carousel-item > .d-flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .img-slider {
+    width: 100%;
+    flex: none;
+    height: 260px;
+  }
+
+  .img-slider:last-child {
+    display: block;
+  }
+
+  .game-title {
+    font-size: 17px;
+  }
+
+  .game-tags {
+    flex-wrap: wrap;
+  }
+
+  .game-tag {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .btn-slider {
+    width: 48px;
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .view-btn {
+    width: 180px;
+    height: 55px;
+    font-size: 13px;
+  }
+
+  /* ---------- WHAT WE DO ---------- */
+
+  .wwd {
+    padding: 80px 0;
+  }
+
+  .card-wwd,
+  .wwd-img {
+    height: 260px;
+  }
+
+  .card-wwd {
+    padding: 70px 20px 20px;
+  }
+
+  .card-wwd h3 {
+    font-size: 18px;
+  }
+
+  /* ---------- LOGOS ---------- */
+
+  .logos-section {
+    padding: 80px 0 70px;
+  }
+
+  .marquee-track {
+    gap: 12px;
+  }
+
+  .marquee-track img {
+    width: 70px;
+    height: 70px;
+    border-radius: 12px;
+  }
+
+  /* ---------- TEAM ---------- */
+
+  .team-section {
+    padding: 80px 0;
+  }
+
+  .team-section .row {
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1.5rem;
+  }
+
+  .team-card {
+    height: 400px;
+  }
+
+  .team-info {
+    padding: 25px 45px 25px 20px !important;
+  }
+
+  .team-name {
+    font-size: 19px;
+  }
+
+  .team-role {
+    font-size: 14px;
+  }
+
+  .team-achv {
+    font-size: 12px;
+  }
+
+  .team-nick {
+    right: 15px;
+    bottom: 25px;
+    font-size: 15px;
+  }
+
+  /* ---------- CONTACT ---------- */
+
+  .contact-section {
+    padding: 80px 0;
+  }
+
+  .info-card {
+    min-height: auto;
+    padding: 25px 20px;
+    border-radius: 15px;
+  }
+
+  .info-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 18px;
+  }
+
+  .community-card {
+    padding: 25px 20px;
+    border-radius: 15px;
+  }
+
+  .contact-form {
+    padding: 25px 20px;
+    border-radius: 15px;
+  }
+
+  .form-stats {
+    gap: 20px;
+  }
+
+  /* ---------- FOOTER ---------- */
+
+  .site-footer {
+    padding: 60px 0 25px;
+  }
+
+  .site-footer .col-6 {
+    width: 50%;
+  }
+
+  .footer-links li {
+    margin-bottom: 12px;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 575px) {
+
+  /* ---------- NAVBAR ---------- */
+
+  #my-nav {
+    padding: 0.6rem 0.8rem !important;
+  }
+
+  /* ---------- HERO ---------- */
+
+  .my-header {
+    padding: 100px 15px 60px;
+  }
+
+  .h1-header {
+    font-size: 31px;
+  }
+
+  .pr-header {
+    font-size: 13px;
+  }
+
+  .img-header {
+    height: 210px;
+  }
+
+  .activ-players {
+    width: 135px;
+    height: 70px;
+    left: 5px;
+  }
+
+  .activ-players p:first-child {
+    font-size: 10px !important;
+  }
+
+  .activ-players p:last-child {
+    font-size: 14px !important;
+  }
+
+  /* ---------- HEADINGS ---------- */
+
+  .header-section h2 {
+    font-size: 28px;
+  }
+
+  .span-header-section {
+    font-size: 14px;
+  }
+
+  /* ---------- OUR GAMES ---------- */
+
+  .img-slider {
+    height: 220px;
+  }
+
+  .game-tags {
+    left: 10px;
+  }
+
+  .game-tag {
+    font-size: 9px;
+  }
+
+  .game-title {
+    left: 12px;
+    right: 12px;
+    font-size: 15px;
+  }
+
+  .btn-slider {
+    width: 42px;
+    height: 42px;
+  }
+
+  .view-btn {
+    width: 160px;
+    height: 50px;
+  }
+
+  /* ---------- WHAT WE DO ---------- */
+
+  .card-wwd,
+  .wwd-img {
+    height: 230px;
+  }
+
+  .card-wwd {
+    padding: 60px 15px 15px;
+  }
+
+  .icon-wwd {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  .card-wwd h3 {
+    font-size: 16px;
+  }
+
+  /* ---------- LOGOS ---------- */
+
+  .marquee-track img {
+    width: 60px;
+    height: 60px;
+  }
+
+  /* ---------- TEAM ---------- */
+
+  .team-card {
+    height: 360px;
+  }
+
+  .team-name {
+    font-size: 17px;
+  }
+
+  .team-role {
+    font-size: 13px;
+  }
+
+  .team-achv {
+    font-size: 11px;
+  }
+
+  /* ---------- CONTACT ---------- */
+
+  .info-card {
+    padding: 20px 15px;
+    gap: 15px !important;
+  }
+
+  .info-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .info-card h5 {
+    font-size: 15px;
+  }
+
+  .info-card p {
+    font-size: 13px;
+  }
+
+  .community-card {
+    padding: 20px 15px;
+  }
+
+  .contact-form {
+    padding: 20px 15px;
+  }
+
+  .news-label {
+    font-size: 12px !important;
+  }
+
+  .form-stats h4 {
+    font-size: 23px;
+  }
+
+  .form-stats p {
+    font-size: 11px;
+  }
+
+  /* ---------- FOOTER ---------- */
+
+  .site-footer .col-6 {
+    width: 50%;
+  }
+
+  .footer-text {
+    font-size: 14px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+}
+
+
+/* =========================
+   EXTRA SMALL DEVICES
+========================= */
+
+@media (max-width: 400px) {
+
+  .h1-header {
+    font-size: 27px;
+  }
+
+  .img-header {
+    height: 190px;
+  }
+
+  .activ-players {
+    width: 125px;
+    height: 65px;
+  }
+
+  .header-section h2 {
+    font-size: 25px;
+  }
+
+  .img-slider {
+    height: 200px;
+  }
+
+  .team-card {
+    height: 330px;
+  }
+
+  .team-name {
+    font-size: 15px;
+  }
+
+  .team-nick {
+    font-size: 13px;
+  }
+}
